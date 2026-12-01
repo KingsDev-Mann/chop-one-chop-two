@@ -1,0 +1,22 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.log
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependency and build output
+vendor/
+node_modules/
+
+# Local database exports and backups
+database/local/
+*.sql.zip
+
+# Out-of-scope legacy ecommerce page
+e-com.html
